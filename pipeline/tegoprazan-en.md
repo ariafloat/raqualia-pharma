@@ -30,10 +30,11 @@ Proton pump inhibitors (PPIs) have been used from long ago for gastroesophageal 
 | TEZA | Indonesia |
 | PCAB | India |
 | ТЕГОПРЕКС (Tegoprex) | Russia |
+| TREV | Brazil |
 
 ## Sales & Development Countries
 
-- Number of sales countries: 20
+- Number of sales countries: 22
 - Number of expansion countries: 57
 
 | Country | Licensee | Sub-licensee | Launch Year | Development Status |
@@ -59,6 +60,8 @@ Proton pump inhibitors (PPIs) have been used from long ago for gastroesophageal 
 | Guatemala | 〃 | 〃 | 2024 | Launched |
 | El Salvador | 〃 | 〃 | 2024 | Launched |
 | Panama | 〃 | 〃 | 2025 | Launched |
+| Paraguay | 〃 | 〃 | 2026 | Launched |
+| Ecuador | 〃 | 〃 | 2026 | Launched |
 | Brazil | 〃 | Eurofarma Laboratórios S.A. | - | - |
 | India | 〃 | Dr. Reddy's Laboratories | 2025 | Launched |
 | Russia | 〃 | 〃 | 2026 | Launched |
